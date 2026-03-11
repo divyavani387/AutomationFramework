@@ -1,0 +1,14 @@
+# Maven target
+target/
+
+# TestNG / Surefire reports
+test-output/
+
+# Logs
+logs/
+*.log
+
+# Eclipse files (optional)
+*.class
+*.settings/
+.project
